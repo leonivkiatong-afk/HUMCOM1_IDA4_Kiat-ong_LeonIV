@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your bag | THREAD &amp; FORM</title>
+<meta name="description" content="Review the items in your THREAD &amp; FORM bag, change quantities and see your total.">
+<meta name="theme-color" content="#1f2a2e">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announcement">FREE SHIPPING OVER ₱2,500 &nbsp;|&nbsp; EASY 14-DAY RETURNS</div>
+<header class="site-header"><div class="header-row">
+<div><a class="brand" href="index.html">THREAD &amp; FORM</a><div class="tagline">MEN / WOMEN / FASHION FOR EVERYONE</div></div>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU</button>
+<nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">HOME</a><a href="shop-all.html">SHOP</a><a href="men.html">MEN</a><a href="women.html">WOMEN</a><a href="style-journal.html">JOURNAL</a><a href="about.html">ABOUT</a><a href="size-guide.html">SIZE GUIDE</a><a href="help.html">HELP</a></nav>
+<a class="bag" href="bag.html" aria-current="page">BAG (<span data-bag-count>0</span>)</a>
+</div></header>
+<main id="main">
+
+<div class="page-banner"><h1>Your bag</h1><p>Check your items, change quantities and see your shipping. This is a demo bag stored only in your browser.</p></div>
+<p id="bag-live" class="visually-hidden" role="status" aria-live="polite"></p>
+<section id="bag-empty" class="empty-msg" hidden><h2>Your bag is empty</h2><p>Pick a piece, choose a colour and size, then add it to your bag.</p>
+<div class="button-row"><a class="button" href="shop-all.html">SHOP ALL PIECES</a><a class="button outline" href="style-journal.html#checklist">START THE CHECKLIST</a></div></section>
+<div class="bag-layout" id="bag-full" hidden>
+<section aria-labelledby="items-h"><h2 id="items-h">Items</h2><ul class="bag-items" id="bag-items"></ul>
+<div class="button-row"><a class="button outline" href="shop-all.html">CONTINUE SHOPPING</a><button class="button outline" type="button" id="clear-bag">CLEAR BAG</button></div></section>
+<aside class="summary-card" aria-labelledby="sum-h"><h2 id="sum-h">Order summary</h2>
+<dl class="summary" id="bag-summary"></dl>
+<div class="ship-box"><progress id="ship-progress" max="2500" value="0" aria-labelledby="ship-msg"></progress><p id="ship-msg" class="hint"></p></div>
+<a class="button" href="checkout.html">CHECKOUT</a>
+<p class="hint">Free shipping over ₱2,500, otherwise a flat ₱150. Returns accepted within 14 days.</p></aside>
+</div>
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>THREAD &amp; FORM</strong><p>Fashion for everyone. Practical pieces that mix and match.</p></div>
+<div><strong>SHOP</strong><a href="men.html">Men</a><a href="women.html">Women</a><a href="shop-all.html">Shop all</a><a href="bag.html">Your bag</a><a href="style-journal.html#checklist">Wardrobe checklist</a></div>
+<div><strong>HELP</strong><a href="help.html">FAQ</a><a href="size-guide.html">Size guide</a><a href="help.html#shipping">Shipping and returns</a><a href="help.html#contact">Contact form</a></div>
+<div><strong>CONTACT</strong><p>Email: <a href="mailto:hello@threadandform.example">hello@threadandform.example</a></p><p>We reply within 2 business days.</p></div>
+</div>
+<p class="fine-print">THREAD &amp; FORM is a student design project. The shop, bag and form are demonstrations: no orders are taken and no personal data is stored or sent.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

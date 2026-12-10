@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | THREAD &amp; FORM</title>
+<meta name="description" content="A demonstration checkout for THREAD &amp; FORM. Nothing is sent or charged.">
+<meta name="theme-color" content="#1f2a2e">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announcement">FREE SHIPPING OVER ₱2,500 &nbsp;|&nbsp; EASY 14-DAY RETURNS</div>
+<header class="site-header"><div class="header-row">
+<div><a class="brand" href="index.html">THREAD &amp; FORM</a><div class="tagline">MEN / WOMEN / FASHION FOR EVERYONE</div></div>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU</button>
+<nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">HOME</a><a href="shop-all.html">SHOP</a><a href="men.html">MEN</a><a href="women.html">WOMEN</a><a href="style-journal.html">JOURNAL</a><a href="about.html">ABOUT</a><a href="size-guide.html">SIZE GUIDE</a><a href="help.html">HELP</a></nav>
+<a class="bag" href="bag.html" aria-current="page">BAG (<span data-bag-count>0</span>)</a>
+</div></header>
+<main id="main">
+
+<div class="page-banner"><h1>Checkout</h1><p>This is a demonstration. No order is placed, no payment is taken and nothing you type leaves your device.</p></div>
+<section id="checkout-empty" class="empty-msg" hidden><h2>Your bag is empty</h2><p>Add something to your bag before checking out.</p><div class="button-row"><a class="button" href="shop-all.html">SHOP ALL PIECES</a></div></section>
+<section id="order-done" class="order-done" tabindex="-1" hidden><h2>Thank you, <span id="order-name"></span>!</h2>
+<p>Your demo order number is <strong id="order-number"></strong>. Total: <strong id="order-total"></strong>. Payment: <span id="order-pay"></span>.</p>
+<p>Because this is a design project, no real order was created and nothing was sent. Your bag is now empty.</p>
+<div class="button-row"><a class="button" href="index.html">BACK TO HOME</a><a class="button outline" href="style-journal.html#checklist">CONTINUE THE CHECKLIST</a></div></section>
+<div class="bag-layout" id="checkout-main" hidden>
+<div class="form-card"><p>Fields marked with an asterisk (*) are required.</p>
+<form id="checkout-form" action="checkout.html" method="get">
+<h2>Delivery details</h2>
+<div class="field-row">
+<div class="field"><label for="fullname">Full name *</label><input type="text" id="fullname" name="fullname" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="fullname-hint fullname-error" data-msg-required="Please enter your name."><p class="hint" id="fullname-hint">At least 2 characters.</p><p class="error" id="fullname-error"></p></div>
+<div class="field"><label for="email">Email address *</label><input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-hint email-error" data-msg-required="Please enter your email address." data-msg-type="Please enter a valid email, like name@example.com."><p class="hint" id="email-hint">Example: name@example.com</p><p class="error" id="email-error"></p></div>
+</div>
+<div class="field"><label for="phone">Mobile number *</label><input type="tel" id="phone" name="phone" required inputmode="tel" pattern="(\+63|0)9[0-9]{9}" autocomplete="tel" aria-describedby="phone-hint phone-error" data-msg-required="Please enter a mobile number so the courier can reach you." data-msg-pattern="Please use a Philippine mobile number like 09171234567."><p class="hint" id="phone-hint">Format: 09171234567 or +639171234567</p><p class="error" id="phone-error"></p></div>
+<div class="field"><label for="address">Street address *</label><input type="text" id="address" name="address" required minlength="6" maxlength="120" autocomplete="street-address" aria-describedby="address-hint address-error" data-msg-required="Please enter your street address."><p class="hint" id="address-hint">House number, street and barangay.</p><p class="error" id="address-error"></p></div>
+<div class="field-row">
+<div class="field"><label for="city">City *</label><input type="text" id="city" name="city" required minlength="2" maxlength="60" autocomplete="address-level2" aria-describedby="city-error" data-msg-required="Please enter your city."><p class="error" id="city-error"></p></div>
+<div class="field"><label for="postal">Postal code *</label><input type="text" id="postal" name="postal" required inputmode="numeric" pattern="[0-9]{4}" autocomplete="postal-code" aria-describedby="postal-hint postal-error" data-msg-required="Please enter your postal code." data-msg-pattern="Please enter a 4-digit postal code."><p class="hint" id="postal-hint">4 digits, e.g. 6000</p><p class="error" id="postal-error"></p></div>
+</div>
+<fieldset class="field"><legend>Payment method *</legend>
+<div class="radio-row"><label for="pay-cod"><input type="radio" id="pay-cod" name="payment" value="cod" required data-msg-required="Please choose a payment method."> Cash on delivery</label><label for="pay-bank"><input type="radio" id="pay-bank" name="payment" value="bank"> Bank transfer</label></div>
+<p class="hint">Demo only: we never ask for card numbers.</p><p class="error" id="payment-error"></p></fieldset>
+<div class="field check-row"><label for="agree"><input type="checkbox" id="agree" name="agree" required aria-describedby="agree-error" data-msg-required="Please tick the box to continue."> I understand this is a demonstration and no order will be placed. *</label><p class="error" id="agree-error"></p></div>
+<button class="button" type="submit">PLACE DEMO ORDER</button>
+</form></div>
+<aside class="summary-card" aria-labelledby="co-h"><h2 id="co-h">Your order</h2><ul class="co-items" id="co-items"></ul><dl class="summary" id="co-summary"></dl>
+<a href="bag.html">Edit your bag</a></aside>
+</div>
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>THREAD &amp; FORM</strong><p>Fashion for everyone. Practical pieces that mix and match.</p></div>
+<div><strong>SHOP</strong><a href="men.html">Men</a><a href="women.html">Women</a><a href="shop-all.html">Shop all</a><a href="bag.html">Your bag</a><a href="style-journal.html#checklist">Wardrobe checklist</a></div>
+<div><strong>HELP</strong><a href="help.html">FAQ</a><a href="size-guide.html">Size guide</a><a href="help.html#shipping">Shipping and returns</a><a href="help.html#contact">Contact form</a></div>
+<div><strong>CONTACT</strong><p>Email: <a href="mailto:hello@threadandform.example">hello@threadandform.example</a></p><p>We reply within 2 business days.</p></div>
+</div>
+<p class="fine-print">THREAD &amp; FORM is a student design project. The shop, bag and form are demonstrations: no orders are taken and no personal data is stored or sent.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

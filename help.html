@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help and FAQ | THREAD &amp; FORM</title>
+<meta name="description" content="Answers about delivery, returns, sizing and care, plus a form and email address to contact THREAD &amp; FORM.">
+<meta name="theme-color" content="#1f2a2e">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announcement">FREE SHIPPING OVER ₱2,500 &nbsp;|&nbsp; EASY 14-DAY RETURNS</div>
+<header class="site-header"><div class="header-row">
+<div><a class="brand" href="index.html">THREAD &amp; FORM</a><div class="tagline">MEN / WOMEN / FASHION FOR EVERYONE</div></div>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU</button>
+<nav class="nav" id="site-nav" aria-label="Main navigation"><a href="index.html">HOME</a><a href="shop-all.html">SHOP</a><a href="men.html">MEN</a><a href="women.html">WOMEN</a><a href="style-journal.html">JOURNAL</a><a href="about.html">ABOUT</a><a href="size-guide.html">SIZE GUIDE</a><a href="help.html" aria-current="page">HELP</a></nav>
+<a class="bag" href="bag.html">BAG (<span data-bag-count>0</span>)</a>
+</div></header>
+<main id="main">
+
+<div class="page-banner"><h1>Help and FAQ</h1><p>Quick answers to common questions. Can't find yours? Contact us at the bottom of this page.</p></div>
+<div class="contact-box"><p><strong>Email:</strong> <a href="mailto:hello@threadandform.example">hello@threadandform.example</a></p><p><strong>Reply time:</strong> within 2 business days</p><p><strong>Also see:</strong> <a href="size-guide.html">Size guide</a></p></div>
+<div class="section-head"><h2>FREQUENTLY ASKED QUESTIONS</h2></div>
+<details id="shipping"><summary>How long does delivery take?</summary><p>Orders to Metro Manila usually arrive in 2 to 4 business days. Other areas take 4 to 7 business days. Shipping is free on orders over ₱2,500; smaller orders pay a flat ₱150 (sample rate).</p></details><details id="returns"><summary>What is your returns policy?</summary><p>You can return unworn items with their tags within 14 days of delivery for a refund or an exchange. Email us with your order number and we will send the steps.</p></details><details id="sizing"><summary>How do I choose my size?</summary><p>Measure your chest, waist and hips, then compare them with the table in our size guide. If you are between sizes, pick the larger size for a relaxed fit.</p></details><details id="care"><summary>How should I wash my clothes?</summary><p>Always follow the care label sewn into the garment. In general, washing in cold water and drying in the shade helps clothes last longer.</p></details><details id="demo"><summary>Can I really buy these items?</summary><p>Not yet. THREAD & FORM is a student design project. You can fill the bag and walk through checkout to see how it works, but no orders or payments are processed.</p></details><details id="reply"><summary>How fast will you reply to my message?</summary><p>We aim to reply within 2 business days. You can use the form below or email hello@threadandform.example.</p></details>
+<div class="section-head" id="contact"><h2>SEND US A QUESTION</h2></div>
+<div class="form-card">
+<p>Fields marked with an asterisk (*) are required.</p>
+<form id="contact-form" action="help.html" method="get">
+<div class="field-row">
+<div class="field"><label for="fullname">Full name *</label><input type="text" id="fullname" name="fullname" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="fullname-hint fullname-error" data-msg-required="Please enter your name.">
+<p class="hint" id="fullname-hint">At least 2 characters.</p><p class="error" id="fullname-error"></p></div>
+<div class="field"><label for="email">Email address *</label><input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-hint email-error" data-msg-required="Please enter your email address." data-msg-type="Please enter a valid email, like name@example.com.">
+<p class="hint" id="email-hint">Example: name@example.com</p><p class="error" id="email-error"></p></div>
+</div>
+<div class="field-row">
+<div class="field"><label for="phone">Mobile number (optional)</label><input type="tel" id="phone" name="phone" inputmode="tel" pattern="(\+63|0)9[0-9]{9}" autocomplete="tel" aria-describedby="phone-hint phone-error" data-msg-pattern="Please use a Philippine mobile number like 09171234567.">
+<p class="hint" id="phone-hint">Format: 09171234567 or +639171234567</p><p class="error" id="phone-error"></p></div>
+<div class="field"><label for="topic">Topic *</label><select id="topic" name="topic" required aria-describedby="topic-error" data-msg-required="Please choose a topic."><option value="">Choose a topic</option><option>Sizing help</option><option>Delivery</option><option>Returns</option><option>Accessibility feedback</option><option>Something else</option></select>
+<p class="error" id="topic-error"></p></div>
+</div>
+<fieldset class="field"><legend>How should we reply? *</legend>
+<div class="radio-row"><label for="reply-email"><input type="radio" id="reply-email" name="reply" value="email" required data-msg-required="Please choose how you would like us to reply."> By email</label><label for="reply-phone"><input type="radio" id="reply-phone" name="reply" value="phone"> By phone</label></div>
+<p class="error" id="reply-error"></p></fieldset>
+<div class="field"><label for="message">Your message *</label><textarea id="message" name="message" rows="5" required minlength="20" maxlength="500" aria-describedby="message-hint message-error" data-msg-required="Please write your question."></textarea>
+<p class="hint" id="message-hint">20 to 500 characters.</p><p class="error" id="message-error"></p></div>
+<div class="field check-row"><label for="consent"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error" data-msg-required="Please tick the box so we know you agree."> I agree that THREAD &amp; FORM may reply to this message. *</label>
+<p class="error" id="consent-error"></p></div>
+<button class="button" type="submit">SEND MESSAGE</button>
+<p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+</form></div>
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<div><strong>THREAD &amp; FORM</strong><p>Fashion for everyone. Practical pieces that mix and match.</p></div>
+<div><strong>SHOP</strong><a href="men.html">Men</a><a href="women.html">Women</a><a href="shop-all.html">Shop all</a><a href="bag.html">Your bag</a><a href="style-journal.html#checklist">Wardrobe checklist</a></div>
+<div><strong>HELP</strong><a href="help.html">FAQ</a><a href="size-guide.html">Size guide</a><a href="help.html#shipping">Shipping and returns</a><a href="help.html#contact">Contact form</a></div>
+<div><strong>CONTACT</strong><p>Email: <a href="mailto:hello@threadandform.example">hello@threadandform.example</a></p><p>We reply within 2 business days.</p></div>
+</div>
+<p class="fine-print">THREAD &amp; FORM is a student design project. The shop, bag and form are demonstrations: no orders are taken and no personal data is stored or sent.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
